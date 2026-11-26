@@ -1,0 +1,11 @@
+serial,categoria,marca,modelo,status,local,responsavel,observacao
+NB-DL-001,notebook,Dell,Latitude 5440,disponivel,Estoque,,
+NB-DL-002,notebook,Dell,Latitude 3420,em_uso,Loja Centro,Gerente Loja Centro,
+NB-LN-001,notebook,Lenovo,ThinkPad E14,manutencao,Laboratório,,Teclado com falha
+NB-AP-001,notebook,Apple,MacBook Air M1,disponivel,Estoque,,
+IMP-BM-001,impressora_fiscal,Bematech,MP-4200 TH,em_uso,Loja Centro - Caixa 1,Operador Caixa 1,
+IMP-BM-002,impressora_fiscal,Bematech,MP-4200 TH,danificado,Estoque,,Guilhotina quebrada
+FIS-DT-001,impressora_fiscal,DATECS,DP-25,disponivel,Estoque,,
+MQ-VF-001,maquininha,Verifone,VX820 CTLS,em_uso,Loja Shopping - Caixa 2,Operador Caixa 2,
+MQ-VF-002,maquininha,Verifone,VX820 CTLS,condenado,Descarte,,Display queimado
+MQ-IN-001,maquininha,Ingenico,M430,disponivel,Estoque,,
