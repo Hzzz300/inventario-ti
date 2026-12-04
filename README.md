@@ -9,6 +9,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-sem%20servidor-a855f7?logo=sqlite&logoColor=white)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-zero-ec4899)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-8b5cf6)
+![Status](https://img.shields.io/badge/status-v1.0%20est%C3%A1vel-4ade80)
 
 </div>
 
@@ -133,6 +134,17 @@ pip install -e ".[dev]"
 ruff check .     # padrão de código
 pytest -q        # 10 testes: regras de negócio, CSV e CLI
 ```
+
+## 📚 O que aprendi
+
+- **Modelar regra de negócio no domínio**, não na interface: as transições de status ficam em `models.py` e valem para CLI, CSV e qualquer interface futura.
+- **SQLite com histórico de auditoria**: cada movimentação vira uma linha imutável em `MOVIMENTACOES`.
+- **Testar o que importa**: os testes cobrem as regras ("condenado não volta", "em uso exige responsável"), não só o caminho feliz.
+- **CI em matriz** (Python 3.10 a 3.13) com lint e testes a cada push.
+
+## 📌 Status
+
+✅ **v1.0.0 estável** (nov/2026), com CI verde. Evolui pelos itens abaixo.
 
 ## 🗺️ Próximos passos
 - [ ] Relatório HTML com gráficos
